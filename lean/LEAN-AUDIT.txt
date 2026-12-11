@@ -1,0 +1,22 @@
+Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+'C5InducedMatchings.MultiGraph.localBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'C5InducedMatchings.MultiGraph.mainBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'C5InducedMatchings.Sharpness.attains_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'C5InducedMatchings.MultiGraph.constructive_local_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'C5InducedMatchings.MultiGraph.equality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'C5InducedMatchings.MultiGraph.connected_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'C5InducedMatchings.MultiGraph.stability' depends on axioms: [propext, Classical.choice, Quot.sound]
+'C5InducedMatchings.MultiGraph.connected_degree_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'C5InducedMatchings.WeightedCycle.attains_connected_degree_two_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'C5InducedMatchings.WeightedCycle.attains_connected_degree_two_bound_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'C5InducedMatchings.MultiGraph.inducedMatchingNumber_of_path_order' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'C5InducedMatchings.MultiGraph.inducedMatchingNumber_eq_copyMatchingNumber' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Verified 12 theorem axiom reports.
